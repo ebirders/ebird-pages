@@ -7,6 +7,8 @@ and by implication, [Semantic Versioning](http://semver.org/).
 
 ## Latest
 
+## 0.3.0
+
 - Moved the package back to ebird.pages. The other project was renamed too. Sigh.
 
 ## 0.2.2 (2025-04-15)

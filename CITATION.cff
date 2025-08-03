@@ -2,7 +2,7 @@ abstract: Python library for extracting data from eBird web pages
 authors:
   - name: Stuart MacKay
 cff-version: 1.2.0
-date-released: 2025-04-15
+date-released: 2025-08-03
 keywords:
   - eBird
   - web pages
@@ -12,4 +12,4 @@ message: If you use this software, please cite it using the metadata from this f
 repository-artifact: "http://pypi.python.org/pypi/ebird-pages/"
 repository-code: "https://github.com/ebirders/ebird-pages"
 title: eBird Pages
-version: 0.2.2
+version: 0.3.0
