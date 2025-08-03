@@ -1,6 +1,6 @@
-abstract: Scrapers for eBird checklist web pages
+abstract: Python library for extracting data from eBird web pages
 authors:
-  - name: Project Babbler
+  - name: Stuart MacKay
 cff-version: 1.2.0
 date-released: 2025-04-15
 keywords:
@@ -9,7 +9,7 @@ keywords:
   - web scraper
 license: MIT License
 message: If you use this software, please cite it using the metadata from this file.
-repository-artifact: "http://pypi.python.org/pypi/ebird-scrapers/"
-repository-code: "https://github.com/ProjectBabbler/ebird-scrapers"
-title: eBird Scrapers
+repository-artifact: "http://pypi.python.org/pypi/ebird-pages/"
+repository-code: "https://github.com/ebirders/ebird-pages"
+title: eBird Pages
 version: 0.2.2

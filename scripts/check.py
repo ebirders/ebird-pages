@@ -10,7 +10,7 @@ etc. report that format of the webpages has not changed.
 
 from faker import Faker
 
-from ebird.scrapers import get_checklist, get_recent_checklists
+from ebird.pages import get_checklist, get_recent_checklists
 
 fake = Faker()
 

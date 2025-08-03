@@ -6,8 +6,8 @@ __version__ = "0.2.2"
 
 # Import all the functions that make up the public API.
 # noinspection PyUnresolvedReferences
-from ebird.scrapers.checklists import get_checklist
-from ebird.scrapers.recent import get_recent_checklists
+from ebird.pages.checklists import get_checklist
+from ebird.pages.recent import get_recent_checklists
 
 __all__ = [
     "get_checklist",

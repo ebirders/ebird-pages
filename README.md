@@ -1,8 +1,8 @@
-# eBird Scrapers
+# eBird Pages
 
 Although eBird has an API, not all the information from the database is
 available. The API, for example, does not return links to any uploaded
-photos; comments on an individual observation are also missing. eBird Scrapers
+photos; comments on an individual observation are also missing. eBird Pages
 is a set of scrapers for extracting data from various pages on the eBird
 web site. It complements the API, giving access to all the data that eBird
 makes publicly available.
@@ -10,7 +10,7 @@ makes publicly available.
 ## Install
 
 ```shell
-pip install ebird-scrapers
+pip install ebird-pages
 ```
 
 ## Usage
@@ -21,7 +21,7 @@ unique identifier generated when the checklist was submitted to the eBird
 database:
 
 ```python
-from ebird.scrapers import get_checklist
+from ebird.pages import get_checklist
 
 data = get_checklist("S38429565")
 ```
@@ -33,7 +33,7 @@ page, e.g. https://ebird.org/region/US-MA/recent-checklists. From there you
 can download each checklist:
 
 ```python
-from ebird.scrapers import get_checklist, get_recent_checklists
+from ebird.pages import get_checklist, get_recent_checklists
 
 for item in get_recent_checklists("US-MA"):
     checklist = get_checklist(item["identifier"])
@@ -141,11 +141,11 @@ The data returned by ``get_checklist`` looks like this:
 
 ## Project Information
 
-* Issues: https://github.com/ProjectBabbler/ebird-scrapers/issues
-* Repository: https://github.com/ProjectBabbler/ebird-scrapers
+* Issues: https://github.com/ebirders/ebird-pages/issues
+* Repository: https://github.com/ebirders/ebird-pages/
 
 The app is tested on Python 3.8+.
 
 ## License
 
-eBird Scrapers is released under the terms of the [MIT](https://opensource.org/licenses/MIT) license.
+eBird Pages is released under the terms of the [MIT](https://opensource.org/licenses/MIT) license.

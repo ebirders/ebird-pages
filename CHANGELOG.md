@@ -7,6 +7,8 @@ and by implication, [Semantic Versioning](http://semver.org/).
 
 ## Latest
 
+- Moved the package back to ebird.pages. The other project was renamed too. Sigh.
+
 ## 0.2.2 (2025-04-15)
 
 - Fixed parsing historical checklists, where distance travelled is not set.

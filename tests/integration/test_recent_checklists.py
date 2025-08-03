@@ -1,6 +1,6 @@
 import pytest
 
-from ebird.scrapers import get_checklist, get_recent_checklists
+from ebird.pages import get_checklist, get_recent_checklists
 
 
 def get_identifiers():

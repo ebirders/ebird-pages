@@ -4,7 +4,7 @@ requires = ["setuptools >= 61.0"]
 
 [project]
 authors = [
-  {name = "Project Babbler", email = "projectbabbler@gmail.com"},
+  {name = "Stuart MacKay", email = "smackay@flagstonesoftware.com"},
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -24,10 +24,10 @@ classifiers = [
     "Topic :: Utilities",
     "Topic :: Internet",
 ]
-description = 'Scrapers for pages on the eBird web site'
+description = 'A python library for scraping data from pages on the eBird web site'
 keywords = ["eBird", "web", "scraper"]
 license = {text = "MIT License"}
-name = "ebird-scrapers"
+name = "ebird-pages"
 readme = "README.rst"
 requires-python = ">= 3.8"
 version = "0.2.2"
@@ -38,9 +38,9 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/ProjectBabbler/ebird-scrapers.git"
-Issues = "https://github.com/ProjectBabbler/ebird-scrapers/issues"
-Changelog = "https://github.com/ProjectBabbler/ebird-scrapers/blob/master/CHANGELOG.md"
+Repository = "https://github.com/ebirders/ebird-pages.git"
+Issues = "https://github.com/ebirders/ebird-pages/issues"
+Changelog = "https://github.com/ebirders/ebird-pages/blob/master/CHANGELOG.md"
 
 [tool.setuptools]
 license-files = []
@@ -60,7 +60,7 @@ message = "New version: {current_version} → {new_version}"
 commit_args = ""
 
 [[tool.bumpversion.files]]
-filename = "src/ebird/scrapers/__init__.py"
+filename = "src/ebird/pages/__init__.py"
 search = '__version__ = "{current_version}"'
 replace = '__version__ = "{new_version}"'
 
